@@ -3,7 +3,7 @@ https://www.erdcloud.com/d/kcrsmdrdbGZbNY9cZ
 
 ## v1.0 (2025.12.14)
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/ed9aff9c-4add-41b2-959e-67d7ccaea45e" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ed9aff9c-4add-41b2-959e-67d7ccaea45e" />
 
 ### 논의
 - 사용자마다 카테고리를 다르게 보여줄 것인지.
