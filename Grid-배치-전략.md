@@ -82,18 +82,18 @@ for (c in 0..columns - item.colSpan) {
 
 **축 쌓기 방식 알고리즘 수정**
 ```
-            var bestCol = -1
-            var bestBaseRow = Int.MAX_VALUE
+var bestCol = -1
+var bestBaseRow = Int.MAX_VALUE
 
-            for (c in 0..columns - item.colSpan) {
-                val baseRow = (c until c + item.colSpan).maxOf { columnHeights[it] }
-                if (baseRow + item.rowSpan > rows) continue
+for (c in 0..columns - item.colSpan) {
+    val baseRow = (c until c + item.colSpan).maxOf { columnHeights[it] }
+    if (baseRow + item.rowSpan > rows) continue
 
-                if (baseRow < bestBaseRow) {
-                    bestBaseRow = baseRow
-                    bestCol = c
-                }
-            }
+    if (baseRow < bestBaseRow) {
+        bestBaseRow = baseRow
+        bestCol = c
+    }
+}
 ```
 가장 낮은 최적의 열을 찾는 방식으로 수정
 
