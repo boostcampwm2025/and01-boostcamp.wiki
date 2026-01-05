@@ -26,3 +26,5 @@ services:
 - `docker compose logs backend` : backend 로그 보기
 
 ---
+
+우리 서비스 구축한 내용 작성 중.
