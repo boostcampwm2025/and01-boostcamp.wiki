@@ -2,6 +2,8 @@
 
 ## 로컬(개발용)에서 docker 실행 방법
 
+### 방법 1: DB만 docker로 띄워서 사용한다.
+
 1. `docker compose up -d db`
 > 백그라운드에서 DB 실행
 
@@ -10,6 +12,27 @@
 
 3. backend는 그냥 IDE에서 실행 가능.
 
+### 방법 2: 로컬에서도 배포환경과 비슷하게 다 docker로 띄워서 사용한다.
+
+1. .env 파일 수정
+
+- 수정 전: `DB_URL=DB_URL=jdbc:postgresql://localhost:{port}/dbname`
+  - DB_URL에서 localhost 를 db로 바꿔준다. 나머지는 동일하니 localhost를 db로 바꿔주기만 하면 됨.
+
+- 수정 후: `DB_URL=DB_URL=jdbc:postgresql://db:{port}/dbname`
+
+
+2. `docker compose up -d --build`
+> 이미지를 재빌드하고, 모든 컨테이너를 백그라운드에서 띄운다.
+> 로컬에서는 반드시 이미지 재빌드를 해야 해서 --build 필수.
+
+3. `docker compose down`
+> 전체 컨테이너 종료 및 삭제
+
+4. docker compose up -d --build backend`
+> backend 만 다시 재시작
+
+<br/>
 
 ### docker 서비스 별로 중지, 실행 시키고 log를 따로 볼 수 있음.
 
