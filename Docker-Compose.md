@@ -8,7 +8,7 @@
 2. `docker compose down`
 > 실행중인 모든 컨테이너 정지 및 삭제 -> DB 종료
 
-3. backend는 그냥 IDE에서 실행.
+3. backend는 그냥 IDE에서 실행 가능.
 
 
 ### docker 서비스 별로 중지, 실행 시키고 log를 따로 볼 수 있음.
