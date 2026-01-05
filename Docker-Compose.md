@@ -1,17 +1,18 @@
 # Docker 아키텍처 및 배포 과정
 
-
-
 ## 로컬(개발용)에서 docker 실행 방법
 
-`docker compose up -d`
-> 백그라운드에서 실행
+1. `docker compose up -d`
+> 백그라운드에서 실행 (로컬에서 백엔드 실행할 때 이걸로 실행)
 
-docker compose down
-> 실행 중인 컨테이너들을 정지시킨 후 삭제
+2. `docker compose down backend`
+> 실행중인 'backend' 컨테이너만 정지 및 삭제
+
+3. docker compose down
+> 실행 중인 컨테이너들을 모두 정지시킨 후 삭제
 데이터는 삭제 안됨!!
 
-`docker compose down -v`
+4. `docker compose down -v`
 > 컨테이너 모두 정지하고 데이터까지 삭제 (조심해서 써야 함.) 로컬db라면 써도 됨.
 
 
