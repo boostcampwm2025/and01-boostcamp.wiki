@@ -7,10 +7,10 @@
 1. `docker compose up -d db`
 > 백그라운드에서 DB 실행
 
-2. `docker compose down`
-> 실행중인 모든 컨테이너 정지 및 삭제 -> DB 종료
+2. backend는 그냥 IDE에서 실행 가능.
 
-3. backend는 그냥 IDE에서 실행 가능.
+3. `docker compose down`
+> 실행중인 모든 컨테이너 정지 및 삭제 -> DB 종료
 
 ### 방법 2: 로컬에서도 배포환경과 비슷하게 다 docker로 띄워서 사용한다.
 
