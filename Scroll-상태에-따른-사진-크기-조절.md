@@ -6,7 +6,9 @@
 
 ## 문제 상황
 처음에는 단순히 사진의 크기 조절을 위해 `Modifier.graphicsLayer`를 활용하여 scale 조절을 하니 사진의 크기는 줄었으나 공간을 차지하고 있는 문제 발생했습니다.
-이는 `Modifier.graphicsLayer`의 scale 값을 갱신하게 되면 Draw 단계 중 GPU가 그리는 단계만 다시 진행하게 됩니다. 즉, Layout 단계와 Draw 단계 중 DrawModifier를 적용하는 부분은 넘어가고, graphicsLayer가 적용되는 부분만을 진행하게 됩니다. 이는 Pixel을 그리는 단계이므로 실질적으로 그 전에 배치되었던 공간을 변경하지 않습니다. 그렇기 때문에 사진은 작아지도록 보여지지만 그 전에 사진이 가지고 있던 공간은 유지되고 있었습니다.
+
+`Modifier.graphicsLayer`의 scale 값을 갱신하게 되면 Draw 단계 중 GPU가 그리는 단계만 다시 진행하게 됩니다. 즉, Layout 단계와 Draw 단계 중 DrawModifier를 적용하는 부분은 넘어가고, graphicsLayer가 적용되는 부분만을 진행하게 됩니다. 이는 Pixel을 그리는 단계이므로 실질적으로 그 전에 배치되었던 공간을 변경하지 않습니다. 그렇기 때문에 사진은 작아지도록 보여지지만 그 전에 사진이 가지고 있던 공간은 유지되고 있었습니다.
+
 따라서 `Modifier.graphicsLayer`를 사용하기 보다는 `Modifier.height()`에 scroll 상태에 따라 변경되는 height 값을 넣어 Layout 단계에서 다시 시작하도록 변경했습니다.
 
 ## 학습 내용
