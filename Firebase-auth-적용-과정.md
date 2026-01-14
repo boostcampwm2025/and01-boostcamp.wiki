@@ -1,1 +1,3 @@
-작성
+## 참고한 문서
+### [Android에서 Firebase 인증 시작하기](https://firebase.google.com/docs/auth/android/start?hl=ko&_gl=1*1l5bs3j*_up*MQ..*_ga*MTAxMDY4OTI4NC4xNzY4Mzc4MDgz*_ga_CW55HF8NVT*czE3NjgzNzgwODIkbzEkZzAkdDE3NjgzNzgwODIkajYwJGwwJGgw) 
+### [Google on Android로 인증](https://firebase.google.com/docs/auth/android/google-signin?hl=ko&_gl=1*14r2wc6*_up*MQ..*_ga*MTAxMDY4OTI4NC4xNzY4Mzc4MDgz*_ga_CW55HF8NVT*czE3NjgzNzgwODIkbzEkZzAkdDE3NjgzNzgwODIkajYwJGwwJGgw)
