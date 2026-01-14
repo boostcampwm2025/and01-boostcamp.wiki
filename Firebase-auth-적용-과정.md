@@ -62,6 +62,8 @@ Google Account on Device
 
 ### 4. 구글 계정 확인 후 로그인
 
+**이후에는 앱 종료시에도 Firebase Authentication SDK가 로그인 상태를 자동으로 유지·복원·관리한다.**
+
 <img width="925" height="369" alt="image" src="https://github.com/user-attachments/assets/aa7723b4-3edc-4312-9a0b-37978d9ca977" />
 
 
