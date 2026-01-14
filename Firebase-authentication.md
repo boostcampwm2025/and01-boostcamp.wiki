@@ -1,4 +1,7 @@
-## Firebase authentication란?
+## Firebase Authentication란?
+
+**사용자 인증을 위한 백엔드 서비스로,  
+자체 서버 없이도 인증 기능을 제공하며 필요 시 자체 서버와 혼합하여 사용할 수 있도록 SDK를 지원한다.**
 
 <img width="1019" height="496" alt="image" src="https://github.com/user-attachments/assets/03e7a2ce-8db1-481e-a382-8b43f300a3bf" />
 <br>
