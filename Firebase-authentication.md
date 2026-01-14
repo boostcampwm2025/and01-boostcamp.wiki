@@ -10,6 +10,9 @@
 ## 주요 기능
 ### FirebaseUI 인증
 
+**Firebase Authentication과 연동된 기본 로그인 UI를 제공하여  
+인증 기능을 빠르게 구현할 수 있도록 지원한다.**
+
 <img width="1009" height="368" alt="image" src="https://github.com/user-attachments/assets/4a34b9f3-beb8-4738-a29e-1068a88c9ac3" />
 
 <br><br><br><br>
