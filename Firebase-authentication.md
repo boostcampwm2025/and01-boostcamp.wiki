@@ -42,8 +42,8 @@ SAML 및 OpenID Connect 연동, 사용자 활동 로깅,
 ## 프로젝트에서의 활용
 
 **memorip에서는 Firebase Authentication을 사용자 인증 수단으로 사용하며,  
-로그인 성공 시 발급되는 Firebase ID Token을 자체 서버로 전달하여  
-서버에서 토큰 검증을 통해 사용자 인증을 처리하는 구조를 선택했습니다.**
+로그인 성공 시 발급되는 Firebase ID Token을 자체 서버로 전달합니다.  
+이후 서버에서 Firebase sdk를 이용해 토큰을 검증하고 사용자 인증을 처리하는 구조를 선택했습니다.**
 
 <img width="1010" height="448" alt="image" src="https://github.com/user-attachments/assets/62dc876d-e94a-46b9-833d-85c05f8d824d" />
 
