@@ -11,6 +11,7 @@
     <ul>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Docker-Compose"> Docker Compose </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Firebase-auth-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95"> Firebase Auth 적용 과정</a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/커스텀-린트-라이브러리">커스텀 린트 라이브러리</a> </li>
     </ul>
 
 <h1> 프로젝트 구조 </h1>
