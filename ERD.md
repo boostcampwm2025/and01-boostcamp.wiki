@@ -1,7 +1,7 @@
 https://www.erdcloud.com/d/kcrsmdrdbGZbNY9cZ
 
 ## v2.0 (2025.01.26)
-<img width="70%" height="1302" alt="image" src="https://github.com/user-attachments/assets/8d67dd6c-97f8-41e9-a514-3c2ff4db33c0" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8d67dd6c-97f8-41e9-a514-3c2ff4db33c0" />
 
 ### 변경 사항
 - Firebase 인증 추가
