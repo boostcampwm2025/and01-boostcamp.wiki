@@ -1,5 +1,16 @@
 https://www.erdcloud.com/d/kcrsmdrdbGZbNY9cZ
 
+## v2.0 (2025.01.26)
+<img width="100%" height="1302" alt="image" src="https://github.com/user-attachments/assets/8d67dd6c-97f8-41e9-a514-3c2ff4db33c0" />
+
+### 변경 사항
+- Firebase 인증 추가
+- 그룹-사용자 관계 테이블 제거
+- 카테고리→태그로 변경
+- 주소 구조 세분화
+- group_places 테이블 추가.
+  - - `start_at`, `end_at` 필드를 포함하여 그룹에서 장소를 사용하는 기간을 추적하는 필드를 group_places 테이블로 분리.
+
 
 ## v1.0 (2025.12.14)
 
