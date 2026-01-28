@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/f15caefd-627f-4603-866e-26e422e41566" width="840" />
+<img width="1100" alt="image" src="https://github.com/user-attachments/assets/22a4b0cc-be77-42a2-9147-9bf7d8c15b64" />
 
 ## 프로젝트
 
