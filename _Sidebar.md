@@ -1,5 +1,6 @@
 <h1> Home </h1>
     <ul>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki"> Home </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B8%B0%ED%9A%8D"> 기획 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0"> 그라운드 룰 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0"> 주간 회고 </a> </li>
