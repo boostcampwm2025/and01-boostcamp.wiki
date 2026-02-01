@@ -26,8 +26,6 @@
 | [@GwonDongHyeon21](https://github.com/GwonDongHyeon21) | [@uselessnaming](https://github.com/uselessnaming) | [@HJunng](https://github.com/HJunng) | [@hoyadong1](https://github.com/hoyadong1) |
 |이미지 처리, 컨벤션 라이브러리 담당|장소 상세, 시간표 담당|그룹, 지도 클러스터링 담당|장소 필터링, 시간표 담당| 
 
-## [기획](https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B8%B0%ED%9A%8D#%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98)
-
 ## 팀 성장 목표
 
 - 코드 리뷰 : 자세한 설명과 시각적인 자료(영상)을 포함한 PR 작성 후, 모든 팀원들의 리뷰 확인 및 반영을 통해 일정 수준 이상의 팀원들의 이해도를 맞추기
@@ -36,5 +34,6 @@
 - 테스트 : 주요 기능에 대한 테스트 커버리지 달성
 - 재사용 가능한 라이브러리 구축 : 프로젝트 전용 린트 라이브러리 제작하여 개발 생산성 높임
 
+## [기획](https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B8%B0%ED%9A%8D#%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98)
 
 ## [API 명세](http://49.50.132.94:8080/swagger-ui/index.html)
