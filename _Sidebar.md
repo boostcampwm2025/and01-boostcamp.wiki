@@ -39,4 +39,5 @@
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Grid-%EB%B0%B0%EC%B9%98-%EC%A0%84%EB%9E%B5"> Grid 배치 전략 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Scroll-%EC%83%81%ED%83%9C%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%82%AC%EC%A7%84-%ED%81%AC%EA%B8%B0-%EC%A1%B0%EC%A0%88"> Scroll 상태에 따른 사진 크기 조절 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%82%AC%EC%A7%84%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%83%89-%EC%A1%B0%EC%A0%88"> 사진에 따른 텍스트 색 조절 </a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Image-Crop-System"> Image Crop System </a> </li>
     </ul>
