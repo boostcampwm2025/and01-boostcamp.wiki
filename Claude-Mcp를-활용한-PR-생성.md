@@ -33,5 +33,17 @@ claude_desktop_config 파일이 없다면 만들고 내용을 추가한다.
 Claude 앱을 완전히 종료 후 다시 실행하여 해당 화면으로 돌아온다. <br>
 만약 사진과 같이 running 상태가 아니라 에러가 날 경우 node.js를 설치 후 다시 확인한다.
 
+### PR 생성 후 활용
+
+<img width="1022" height="766" alt="image" src="https://github.com/user-attachments/assets/1766b8de-7240-4987-b771-3e02c0bbf520" />
+작업을 마친 후 PR을 하나 생성하고 Claude에게 다음과 같은 형식으로 말한다.
+
+
+### 작성된 PR 검토
+
+
+AI가 작성한 PR 내용을 검토한다.
+
+
 
 
