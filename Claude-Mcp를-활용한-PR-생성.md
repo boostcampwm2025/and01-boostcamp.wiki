@@ -42,6 +42,8 @@ Claude 앱을 완전히 종료 후 다시 실행하여 해당 화면으로 돌�
 ### 작성된 PR 검토
 
 
+<img width="1249" alt="image" src="https://github.com/user-attachments/assets/2f1bc791-09e2-41e0-93ce-331eb7b52e4f" />
+
 AI가 작성한 PR 내용을 확인하고 빠진 내용이나 틀린 내용이 있다면 수정한다.
 
 
