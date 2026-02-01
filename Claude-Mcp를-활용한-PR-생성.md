@@ -14,5 +14,5 @@
 
 <img width="1024" alt="image" src="https://github.com/user-attachments/assets/da8ad9b8-bf75-4f70-9220-968a8761e5b8" />
 
-좌측 상단 메뉴 아이콘의 파일 > 설정 > 데스크톱 앱 > 개발자 > 구성 편집을 누른다.
+좌측 상단 메뉴 아이콘 > 파일 > 설정 > 데스크톱 앱 > 개발자 > 구성 편집을 누른다.
 
