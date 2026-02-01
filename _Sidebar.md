@@ -14,7 +14,7 @@
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Docker-Compose"> Docker Compose </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Firebase-auth-%EC%A0%81%EC%9A%A9-%EA%B3%BC%EC%A0%95"> Firebase Auth 적용 과정</a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/커스텀-린트-라이브러리">커스텀 린트 라이브러리</a> </li>
-        <li><a href="[https://github.com/boostcampwm2025/and01-boostcamp/wiki/커스텀-린트-라이브러리](https://github.com/boostcampwm2025/and01-boostcamp/wiki/Mcp%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-PR-%EC%83%9D%EC%84%B1-%EC%9E%90%EB%8F%99%ED%99%94)">MCP를 활용한 PR 생성</a> </li>
+        <li><a href="">MCP를 활용한 PR 생성</a> </li>
     </ul>
 
 <h1> 프로젝트 구조 </h1>
