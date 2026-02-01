@@ -2,7 +2,8 @@
     <ul>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki"> Home </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84"> 프로젝트 설계 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B8%B0%ED%9A%8D"> 기획 </a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C"> 프로젝트 기획서 </a> </li>
+        <li><a href="https://www.figma.com/design/hakTEkGxm6bcZDnOgNgzL4/And01_%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=1524-3689&t=339b7InwhzNy9dhu-1"> 기능 명세 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0"> 그라운드 룰 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0"> 주간 회고 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%8C%80-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95"> 팀 주간 일정 </a> </li>
