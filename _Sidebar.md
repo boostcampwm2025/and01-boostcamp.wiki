@@ -8,6 +8,7 @@
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0"> 주간 회고 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%8C%80-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95"> 팀 주간 일정 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D"> 회의록 </a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/AI-%ED%99%9C%EC%9A%A9-%EB%A1%9C%EA%B7%B8"> AI 활용 로그 </a> </li>
     </ul>
 
 <h1> 프로젝트 세팅 </h1>
