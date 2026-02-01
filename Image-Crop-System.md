@@ -2,13 +2,11 @@
 
 Jetpack Compose를 활용하여 구현된 **이미지 크롭(Crop) 시스템**의 아키텍처, 핵심 알고리즘, 그리고 주요 트러블슈팅 사례를 기록합니다.
 
----
-
 ## 1. 시스템 개요 및 아키텍처
 
 ### **Canvas 좌표 변환을 이용한 편집 엔진**
 
-본 시스템은 비트맵 데이터를 직접 조작하는 대신 **Canvas 트랜스폼(Transform)**을 활용한 실시간 편집 기능이 특징입니다.
+본 시스템은 비트맵 데이터를 직접 조작하는 대신 **Canvas 트랜스폼(Transform)** 을 활용한 실시간 편집 기능이 특징입니다.
 
 - **작동 원리**: 편집 과정에서는 화면 좌표계만 가볍게 움직여 리소스를 절약하고, 최종 저장 시점에만 **역연산 로직**을 적용해 비트맵의 정확한 위치를 추출합니다.
 - **주요 장점**: 고해상도 이미지에서도 실시간 조작이 가능하며, 메모리 점유율을 낮췄습니다.
@@ -23,7 +21,7 @@ Jetpack Compose를 활용하여 구현된 **이미지 크롭(Crop) 시스템**�
 - **`CropImageState` (State Layer)**:
     - 이미지 편집의 핵심 상태인 `scale`, `offset`, `cropRect`를 `MutableState`로 관리합니다.
     - `remember`를 통해 리컴포지션 발생 시에도 편집 상태를 유지합니다.
-    - **상태 보존(Persistence)**: 여러 장의 이미지를 동시에 편집할 수 있도록 각 이미지별 트랜스폼 데이터를 `Map<Uri, CropTransformData>` 형태로 관리하여 이미지 전환 시에도 이전 작업 상태를 완벽히 복원합니다.
+    - **상태 보존**: 여러 장의 이미지를 동시에 편집할 수 있도록 각 이미지별 트랜스폼 데이터를 `Map<Uri, CropTransformData>` 형태로 관리하여 이미지 전환 시에도 이전 작업 상태를 완벽히 복원합니다.
 - **`BitmapCropUtil` (Utility Layer)**:
     - 복잡한 수학적 계산(좌표 변환, 가시 영역 역연산)을 담당하는 **Stateless 유틸리티**입니다.
     - 비트맵 샘플링 디코딩, EXIF 회전 처리, 파일 저장(I/O) 등 무거운 작업들을 전담하여 UI 스레드의 부하를 방지합니다.
@@ -120,8 +118,6 @@ return context.contentResolver.openInputStream(uri)?.use { stream ->
 }
 ```
 
----
-
 ### 3.2. EXIF 기반 자동 회전 보정
 
 - **문제 상황:** 제조사마다 사진 방향 기록 방식이 달라, 갤러리 밖에서는 이미지가 90도 단위로 회전되어 출력되는 현상이 발생했습니다.
@@ -137,8 +133,6 @@ val rotatedBitmap = Bitmap.createBitmap(bitmap, 0, 0, bitmap.width, bitmap.heigh
 // 메모리 효율을 위해 원본 비트맵 해제
 if (bitmap != rotatedBitmap) bitmap.recycle()
 ```
-
----
 
 ### 3.3. 이미지 이동 및 경계 제한
 
@@ -161,8 +155,6 @@ fun calculateOffset(bitmap: Bitmap, scale: Float, currentOffset: Offset, pan: Of
     )
 }
 ```
-
----
 
 ### 3.4. 크롭 영역의 비율 및 최소 크기 제한
 
