@@ -30,7 +30,8 @@ claude_desktop_config 파일이 없다면 만들고 내용을 추가한다.
 
 <img width="1024" alt="image" src="https://github.com/user-attachments/assets/da8ad9b8-bf75-4f70-9220-968a8761e5b8" />
 
-Claude 앱을 완전히 종료 후 다시 실행하여 해당 화면으로 돌아온다. 만약 사진과 같이 running 상태가 아니라 에러가 있을 경우 node.js를 설치 후 다시 확인한다.
+Claude 앱을 완전히 종료 후 다시 실행하여 해당 화면으로 돌아온다. <br>
+만약 사진과 같이 running 상태가 아니라 에러가 날 경우 node.js를 설치 후 다시 확인한다.
 
 
 
