@@ -24,7 +24,7 @@ Then은 검증 결과를 확인하는 단계입니다. `assertEquals("기대값"
 <img width="1080" height="38" alt="image" src="https://github.com/user-attachments/assets/9923a548-bb16-4016-b3a7-300f0a4fbe91" />    
 사진과 같이 특정 값에 대해서 return 값을 미리 지정합니다. 해당 함수 호출 시 return 값을 지정하고, 해당 함수가 호출 되었을 때의 흐름을 테스트할 수 있습니다.
 
-> [!Note]
+> [!CAUTION]
 > `io.mockk:mockk` 라이브러리 추가가 필요합니다.
 
 ### Fake
