@@ -28,6 +28,7 @@
     <ul>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Firebase-authentication"> Firebase Authentication </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A7%80%EB%8F%84-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%EB%A7%81-(Map-Clusturing)"> 지도 클러스터링 </a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Test-%ED%99%98%EA%B2%BD"> 안드로이드 테스트 환경 </a> </li>
     </ul>
 
 <h1> 기술 검토 </h1>
