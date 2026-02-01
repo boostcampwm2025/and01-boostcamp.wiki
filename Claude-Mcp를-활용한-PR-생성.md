@@ -16,3 +16,15 @@
 
 좌측 상단 메뉴 아이콘 > 파일 > 설정 > 데스크톱 앱 > 개발자 > 구성 편집을 누른다.
 
+### Claude_desktop_config 설정
+
+<img width="1095" alt="image" src="https://github.com/user-attachments/assets/b64a8676-2f4b-42fe-82fc-9297c0d1d4db" />
+
+claude_desktop_config 파일이 없다면 만들고 내용을 추가한다.
+
+<img width="725" alt="image" src="https://github.com/user-attachments/assets/371b07b4-d7c1-425c-abf4-fcb7e7aa2976" />
+
+"GITHUB_PERSONAL_ACCESS_TOKEN": "" 부분에 본인 깃허브 엑세스 토큰을 넣어준다.
+
+
+
