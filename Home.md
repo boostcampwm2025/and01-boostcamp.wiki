@@ -18,7 +18,8 @@
 
 이를 통해 여행 전 준비 과정의 피로도를 낮추고, 사용자가 여행 자체에 더 집중할 수 있는 경험을 제공하는 것을 목표로 합니다.
 
-### [![프로젝트 구조](https://github.com/user-attachments/assets/1f163468-bc34-4e13-b333-97e0a85deb8b)](https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
+### [프로젝트 구조](https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
+(https://github.com/user-attachments/assets/1f163468-bc34-4e13-b333-97e0a85deb8b)
 
 ## 팀 성장 목표
 
