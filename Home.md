@@ -4,6 +4,8 @@
 
 > "Memo + Trip -> Memorip"
 
+<br/>
+
 ## 프로젝트 소개
 
 > [!NOTE]
@@ -18,6 +20,8 @@
 
 이를 통해 여행 전 준비 과정의 피로도를 낮추고, 사용자가 여행 자체에 더 집중할 수 있는 경험을 제공하는 것을 목표로 합니다.
 
+<br/>
+
 ## 담당자 소개
 
 | 권동현 | 서호준 | 임현정 | 홍원택 |
@@ -25,6 +29,8 @@
 | <img src="https://github.com/GwonDongHyeon21.png" width="150" height="150" style="border-radius:100%" > | <img src="https://github.com/uselessnaming.png" width="150" height="150" style="border-radius:100%" > | <img src="https://github.com/HJunng.png" width="150" height="150" style="border-radius:100%" > | <img src="https://github.com/hoyadong1.png" width="150" height="150" style="border-radius:100%" > |
 | [@GwonDongHyeon21](https://github.com/GwonDongHyeon21) | [@uselessnaming](https://github.com/uselessnaming) | [@HJunng](https://github.com/HJunng) | [@hoyadong1](https://github.com/hoyadong1) |
 |이미지 처리, 컨벤션 라이브러리 담당|장소 상세, 시간표 담당|그룹, 지도 클러스터링 담당|장소 필터링, 시간표 담당| 
+
+<br/>
 
 ## 팀 성장 목표
 
