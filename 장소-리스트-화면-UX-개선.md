@@ -318,6 +318,6 @@ Color.Black.copy(alpha = 0.7f)  // 0.0 (완전 투명) ~ 1.0 (불투명)
 - **권장값: 0.6 ~ 0.8**
 
 
-https://github.com/user-attachments/assets/9fd146bb-14a8-4c56-b8a0-f63b51ea9c4e
+![Adobe Express - KakaoTalk_20260202_194641086](https://github.com/user-attachments/assets/983cc5e5-5b4f-4c5d-a47a-7a8aafe0608e)
 
 
