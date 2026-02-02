@@ -316,3 +316,8 @@ Color.Black.copy(alpha = 0.7f)  // 0.0 (완전 투명) ~ 1.0 (불투명)
 - 너무 낮으면: 가독성 부족
 - 너무 높으면: 이미지가 너무 어두워짐
 - **권장값: 0.6 ~ 0.8**
+
+
+https://github.com/user-attachments/assets/9fd146bb-14a8-4c56-b8a0-f63b51ea9c4e
+
+
