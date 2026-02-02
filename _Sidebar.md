@@ -5,11 +5,6 @@
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C"> 프로젝트 기획서 </a> </li>
         <li><a href="https://www.figma.com/design/hakTEkGxm6bcZDnOgNgzL4/And01_%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=1524-3689&t=339b7InwhzNy9dhu-1"> 기능 명세 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0"> 그라운드 룰 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0"> 주간 회고 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%8C%80-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95"> 팀 주간 일정 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D"> 회의록 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/AI-%ED%99%9C%EC%9A%A9-%EB%A1%9C%EA%B7%B8"> AI 활용 로그 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C"> 발표 자료 </a> </li>
     </ul>
 
 <h1> 프로젝트 세팅 </h1>
@@ -50,3 +45,11 @@
 <h1> 테스트 </h1>
   <ul>
     <li><a href="https://savory-fedora-0e1.notion.site/2e2f0e4795b8805781f8c7fed4ddcf48?source=copy_link"> 테스트 시트 </a> </li>
+
+<h1> 기타 문서 </h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0"> 주간 회고 </a> </li>
+    <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%8C%80-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95"> 팀 주간 일정 </a> </li>
+    <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D"> 회의록 </a> </li>
+    <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/AI-%ED%99%9C%EC%9A%A9-%EB%A1%9C%EA%B7%B8"> AI 활용 로그 </a> </li>
+    <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C"> 발표 자료 </a> </li>
