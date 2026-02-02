@@ -31,7 +31,7 @@
 <h1> 기술 정리 </h1>
     <ul>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8C%80%EC%A4%91%EA%B5%90%ED%86%B5-API-%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0"> 실시간 대중 교통 API 기술 비교 </a> </li>
-        <li><a href="">  </a> </li>
+        <li><a href=""> Jetpack Navigation 3 </a> </li>
         <li><a href=""> MCP </a> </li>
         <li><a href=""> CI CD </a> </li>
     </ul>
