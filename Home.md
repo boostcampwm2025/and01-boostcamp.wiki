@@ -59,8 +59,172 @@
 
 [요구사항]
 
+사용자가 여행 기록을 작성할 때 방문한 장소의 지역 정보를 선택할 수 있어야 합니다.
+
+- 시/도 → 시/군/구 → 읍/면/동 등 계층적 지역 선택 UI 제공
+- 사용자가 필터를 변경할 때마다 즉각적인 반응 필요
+- 오프라인 환경에서도 지역 선택 기능 동작 보장
+- 향후 해외 지역이나 새로운 행정구역 추가에 대응 가능한 구조
+
+---
+
 [시도한 방법 및 문제 상황]
+
+### 초기 접근: 서버 API 방식
+
+지역 데이터를 서버에서 관리하고, 사용자가 필터를 변경할 때마다 API를 호출하는 방식으로 구현했습니다.
+
+```
+사용자 필터 변경 → API 호출 → 서버 응답 → UI 업데이트
+```
+
+**발생한 문제**
+
+1. **사용자 경험 저하**
+   - 필터 변경 시마다 네트워크 지연으로 인한 응답 지연 발생
+   - 시/도 선택 → 시/군/구 로드 → 읍/면/동 로드 과정에서 반복적인 대기 시간
+
+2. **네트워크 의존성**
+   - 오프라인 환경에서 지역 선택 불가
+   - 불안정한 네트워크 환경에서 사용성 저하
+
+3. **서버 부하 및 비용**
+   - 단순 조회 요청이 반복적으로 발생
+   - 불필요한 트래픽 비용 증가
+   - 서버 리소스 낭비
+
+4. **개발 복잡도**
+   - 캐싱 전략 구현 필요
+   - 네트워크 에러 처리 로직 필요
+   - 로딩 상태 관리 필요
+
+<img width="760" alt="기존 방식" src="https://github.com/user-attachments/assets/cfc4b761-93c1-4abd-b24d-fff197da6e3a" />
+
+---
 
 [해결 방안]
 
+### 정적 리소스 내장 방식
+
+행정구역 데이터를 JSON 형태의 정적 리소스로 앱에 내장하여 클라이언트에서 직접 처리하도록 변경했습니다.
+
+<img width="1054" alt="개선된 방식" src="https://github.com/user-attachments/assets/4c8a7a32-717b-4aaf-8a71-b5888225ef52" />
+
+### 구현 방법
+
+#### 1. 데이터 구조 설계
+
+행정구역의 계층 수를 고정하지 않고 **트리 구조**로 표현하여 확장 가능한 구조를 설계했습니다.
+
+```json
+{
+  "code": "11",
+  "name": "서울특별시",
+  "children": [
+    {
+      "code": "11010",
+      "name": "종로구",
+      "children": [
+        {
+          "code": "1101051",
+          "name": "청운효자동",
+          "children": []
+        }
+      ]
+    }
+  ]
+}
+```
+
+**설계 특징**
+
+| 특징 | 설명 |
+|------|------|
+| Tree 기반 파싱 | JSON을 트리 구조로 변환하여 재귀적으로 탐색 |
+| Depth 유연성 | 행정 단계가 추가되어도 변환 코드 수정 불필요 |
+| 높은 재사용성 | 해외 지역이나 다른 카테고리 데이터에도 동일 구조 적용 가능 |
+
+#### 2. 자동화 프로세스
+
+```
+원본 행정구역 데이터 (CSV/Excel)
+        ↓
+  변환 스크립트 실행
+        ↓
+   JSON 파일 생성
+        ↓
+  앱 빌드 시 포함
+        ↓
+클라이언트에서 즉시 사용
+```
+
+#### 3. 클라이언트 구현
+
+```kotlin
+// JSON 리소스 로드
+val regionTree = loadRegionDataFromAssets()
+
+// 특정 지역의 하위 지역 조회
+fun getChildRegions(parentCode: String): List<Region> {
+    return regionTree.findByCode(parentCode)?.children ?: emptyList()
+}
+
+// 검색 기능
+fun searchRegions(query: String): List<Region> {
+    return regionTree.searchRecursive(query)
+}
+```
+
+### 주요 개선 효과
+
+✅ **즉각적인 반응 속도**
+- 네트워크 지연 없이 즉시 필터링 가능
+- 사용자 경험 대폭 향상
+
+✅ **오프라인 지원**
+- 네트워크 연결 없이도 모든 지역 정보 접근 가능
+
+✅ **비용 절감**
+- API 호출 횟수 감소로 서버 부하 및 트래픽 비용 절감
+- 캐싱 로직 불필요
+
+✅ **개발 복잡도 감소**
+- 네트워크 에러 처리 불필요
+- 로딩 상태 관리 불필요
+- 코드 단순화
+
+---
+
 [개선 방안]
+
+### 데이터 업데이트 전략
+
+**현재 방식의 한계**
+- 행정구역 변경 시 앱 업데이트 필요
+- 빠른 대응이 어려움
+
+**개선 방향**
+```kotlin
+// 하이브리드 방식: 로컬 데이터 + 서버 동기화
+class RegionRepository {
+    private val localData = loadFromAssets()
+    private val remoteData = RegionRemoteDataSource()
+    
+    suspend fun getRegions(forceRefresh: Boolean = false): RegionTree {
+        // 1. 로컬 데이터 우선 사용
+        if (!forceRefresh && !isDataExpired()) {
+            return localData
+        }
+        
+        // 2. 백그라운드에서 서버 데이터 동기화
+        return try {
+            val updated = remoteData.fetchLatestRegions()
+            saveToLocalCache(updated)
+            updated
+        } catch (e: Exception) {
+            // 3. 실패 시 로컬 데이터 사용
+            localData
+        }
+    }
+}
+```
