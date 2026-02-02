@@ -39,6 +39,7 @@
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Image-Crop-System"> Image Crop System </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%A0%95%EC%A0%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1-%EC%9E%90%EB%8F%99%ED%99%94"> 정적 데이터 생성 자동화 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/Custom-Grid"> Custom Grid Layout </a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%9E%A5%EC%86%8C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%99%94%EB%A9%B4-UX-%EA%B0%9C%EC%84%A0"> 장소 리스트 UX 개선 </a> </li>
     </ul>
 
 <h1> 테스트 </h1>
