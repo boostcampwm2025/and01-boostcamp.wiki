@@ -20,16 +20,6 @@
 
 <br/>
 
-## 담당자 소개
-
-| 권동현 | 서호준 | 임현정 | 홍원택 |
-|:---:|:---:|:---:|:---:|
-| <img src="https://github.com/GwonDongHyeon21.png" width="150" height="150" style="border-radius:100%" > | <img src="https://github.com/uselessnaming.png" width="150" height="150" style="border-radius:100%" > | <img src="https://github.com/HJunng.png" width="150" height="150" style="border-radius:100%" > | <img src="https://github.com/hoyadong1.png" width="150" height="150" style="border-radius:100%" > |
-| [@GwonDongHyeon21](https://github.com/GwonDongHyeon21) | [@uselessnaming](https://github.com/uselessnaming) | [@HJunng](https://github.com/HJunng) | [@hoyadong1](https://github.com/hoyadong1) |
-|이미지 처리, 컨벤션 라이브러리 담당|장소 상세, 시간표 담당|그룹, 지도 클러스터링 담당|장소 필터링, 시간표 담당| 
-
-<br/>
-
 ## 팀 성장 목표
 
 - 코드 리뷰 : 자세한 설명과 시각적인 자료(영상)을 포함한 PR 작성 후, 모든 팀원들의 리뷰 확인 및 반영을 통해 일정 수준 이상의 팀원들의 이해도를 맞추기
