@@ -42,7 +42,7 @@
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%9E%A5%EC%86%8C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%99%94%EB%A9%B4-UX-%EA%B0%9C%EC%84%A0"> 장소 리스트 UX 개선 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%EC%8B%9C%EA%B0%84%ED%91%9C-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84"> 시간표 구조 설계 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%9C%A0%ED%95%B4%EC%84%B1-%EA%B2%80%EC%97%B4-%EC%8B%9C%EC%8A%A4%ED%85%9C"> 한국어 유해성 검열 시스템 </a> </li>
-        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/역지오코딩(Reverse-Geocoding)-SDK-버전-대응"> 역지오코딩(Reverse Geocoding) SDK 버전 대응 </a> </li>
+        <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/역지오코딩(Reverse-Geocoding)-SDK-버전-대응"> 역지오코딩 SDK 버전 대응 </a> </li>
         <li><a href="https://github.com/boostcampwm2025/and01-boostcamp/wiki/로컬-DB-도입을-통한-실시간-데이터-동기화-및-UI-깜빡임-해결"> 로컬 DB 도입을 통한 실시간 데이터 동기화 및 UI 깜빡임 해결 </a> </li>
     </ul>
 
