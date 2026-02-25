@@ -1,6 +1,6 @@
 ## 문제
 Compose 라이브러리에서 제공하는 Layout이 UI 요구사항을 만족시킬 수 없는 상황
-<img width="1026" height="516" alt="image" src="https://github.com/user-attachments/assets/26f6be87-3661-48e5-8e81-09c90cee93c7" />
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/26f6be87-3661-48e5-8e81-09c90cee93c7" />
 
 
 
