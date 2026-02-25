@@ -2,11 +2,15 @@
 Compose 라이브러리에서 제공하는 Layout이 UI 요구사항을 만족시킬 수 없는 상황
 
 <img width="271" alt="image" src="https://github.com/user-attachments/assets/2466feb8-6931-4baf-b8b6-806e176dcf77" />
+
 **UI 요구사항**
 
 
 <img width="1026" alt="image" src="https://github.com/user-attachments/assets/26f6be87-3661-48e5-8e81-09c90cee93c7" />
+
 **제공되는 레이아웃 비교**
+
+---
 
 
 
